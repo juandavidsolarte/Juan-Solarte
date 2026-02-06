@@ -20,4 +20,4 @@
 
 ## ¿Quién soy?
 
-Soy Ingeniero civil con magister en Bussines Intelligence.Estoy formandome, aprendiendo mas del secto TECH para hacer una transicion a Data Scientist.
+Soy Ingeniero civil con magister en Bussines Intelligence. Estoy formandome, aprendiendo mas del sector TECH para hacer una transicion a Data Scientist.
